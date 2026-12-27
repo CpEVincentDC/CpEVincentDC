@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Vincent Cumayas. I turn data into systems that act. AI and ML Engineer, n8n Automation, Data and Analytics Engineering." />
+  <img src="banner.svg" width="100%" alt="Vincent Cumayas. I turn data into systems that act. AI and ML Engineer, n8n Automation, Data and Analytics Engineering." />
 </p>
 
 ## Hi, I'm Vincent 👋
