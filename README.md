@@ -2,42 +2,24 @@
   <img src="assets/banner.svg" width="100%" alt="Vincent Cumayas. I turn data into systems that act. AI and ML Engineer, n8n Automation, Data and Analytics Engineering." />
 </p>
 
-<p align="center">
-  <b>Pipelines you can trust. AI that does useful work. Automation that runs without chasing.</b>
-</p>
+## Hi, I'm Vincent 👋
 
-## What I Do
+**Still copying data between tools, chasing reports or replying to leads by hand? I build systems that do that for you.**
 
-| Area | What you get |
-|---|---|
-| **AI & ML** | Machine learning and LLM-powered tools built into existing processes |
-| **n8n Automation** | Workflows for lead response, outreach and alerts |
-| **Data Engineering** | ETL/ELT pipelines and Medallion architecture on Snowflake and GCP |
-| **Analytics Engineering** | Data models, Power BI reporting and automated report delivery |
-| **Cloud Architecture** | Real-time, event-driven designs for data and AI workloads |
+I work across data, AI and automation, so I can take a problem from raw data all the way to a working solution. I build the pipelines, shape the data, add AI where it helps and automate the next step. I'm based in the Philippines.
 
-I also mentor junior developers and data scientists.
+## What I Bring
 
-## Featured Work
+- **Data:** SQL, Python, Snowflake, BigQuery, Spark and Fivetran for reliable pipelines
+- **Insights:** data modeling, Power BI and Looker Studio for reports people can act on
+- **AI & ML:** PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain and local models with Ollama
+- **Automation:** n8n workflows, Google Apps Script and scheduled report delivery
+- **Engineering:** Docker, Git, CI/CD, cloud architecture and web apps in React and Node.js
+- **Teamwork:** mentoring junior developers and data scientists
 
-### [AI Speed-to-Lead](https://github.com/CpEVincentDC/n8n-ai-speed-to-lead) · n8n + Ollama
+## See It in Action
 
-**Every new lead gets a reply in seconds.**
-
-- Validates and cleans each lead, then scores it with a local AI model, with rules as a backup
-- Sends a personal reply, saves the lead to a CRM and alerts sales about hot leads
-- Follows up until the lead books
-- Demo tested with a stand-in AI server: 22 of 23 tests pass
-
-```mermaid
-flowchart LR
-    A[New lead] --> B[Validate] --> C[AI score] --> D[Reply] --> E[CRM + alerts] --> F[Follow up]
-```
-
-### More builds
-
-- **Member outreach:** a reusable n8n workflow template with its own test script
-- **Job radar:** collects job posts, scores them against a skill profile, logs matches to Google Sheets and sends Telegram alerts
+**[AI Speed-to-Lead](https://github.com/CpEVincentDC/n8n-ai-speed-to-lead)**: an n8n workflow that scores new leads with AI, replies in seconds and follows up until they book.
 
 ## Tech Stack
 
@@ -72,7 +54,9 @@ flowchart LR
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CpEVincentDC&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 </p>
 
-## Connect
+## Let's Talk
+
+**Have messy data, slow manual work or a role to fill? I'd like to hear about it.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/vincent-cumayas)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cpe.vincentcumayas@gmail.com)
